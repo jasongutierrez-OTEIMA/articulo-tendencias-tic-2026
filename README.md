@@ -1,111 +1,83 @@
-# Nuevas tendencias TIC en la educación y la sociedad digital (2026)
+<p align="center">Universidad Tecnológica OTEIMA<br>Trabajo de investigación</p>
 
-**Artículo investigativo · Diciembre de 2026**
+# Nuevas tendencias TIC en la educación y la sociedad digital
+
+<p align="center">Diciembre de 2026</p>
 
 ## Resumen
 
-Este artículo analiza cuatro tendencias tecnológicas que están cambiando la forma de enseñar y de aprender: la inteligencia artificial (IA) generativa, el aprendizaje adaptativo, la realidad extendida y la ciberseguridad. A partir de una revisión de informes internacionales y metaanálisis, se concluye que estas tecnologías pueden mejorar el aprendizaje cuando tienen un propósito pedagógico claro, pero no lo hacen por sí solas. También aumentan la necesidad de formar docentes, proteger datos y reducir la brecha de acceso.
+El presente trabajo examina cuatro tendencias tecnológicas con presencia creciente en la educación: la inteligencia artificial generativa, el aprendizaje adaptativo, la realidad extendida y la ciberseguridad. Se basa en una revisión de informes de organismos internacionales y de metaanálisis publicados en revistas académicas. La evidencia consultada indica que estas tecnologías pueden favorecer el aprendizaje cuando responden a un propósito pedagógico definido, y que su incorporación exige formación docente, protección de datos y condiciones equitativas de acceso.
 
-**Palabras clave:** inteligencia artificial, aprendizaje adaptativo, realidad extendida, ciberseguridad, sociedad digital.
+*Palabras clave:* inteligencia artificial, aprendizaje adaptativo, realidad extendida, ciberseguridad, sociedad digital.
 
-## Contenido
+## Introducción
 
-1. [Introducción](#1-introducción)
-2. [Metodología](#2-metodología)
-3. [Inteligencia artificial en la educación](#3-inteligencia-artificial-en-la-educación)
-4. [Aprendizaje personalizado adaptativo](#4-aprendizaje-personalizado-adaptativo)
-5. [Realidad extendida](#5-realidad-extendida)
-6. [Ciberseguridad](#6-ciberseguridad)
-7. [Impacto en la sociedad digital](#7-impacto-en-la-sociedad-digital)
-8. [Conclusiones](#8-conclusiones)
-9. [Referencias](#9-referencias)
+Las tecnologías de la información y la comunicación (TIC) ya no ocupan un lugar ocasional en el aula. Intervienen en la forma en que los estudiantes buscan información, redactan, practican y son evaluados. De los cambios recientes, el más visible es la inteligencia artificial (IA) generativa, que en pocos años pasó a ser una herramienta de uso cotidiano.
 
-## 1. Introducción
+Este trabajo busca responder qué efectos tienen las tendencias tecnológicas emergentes en la educación y en la sociedad digital, y qué condiciones se requieren para aprovecharlas.
 
-Las tecnologías de la información y la comunicación (TIC) dejaron de ser un apoyo ocasional en el aula. Hoy forman parte de la manera en que los estudiantes buscan información, redactan, practican y son evaluados. El cambio más visible es la IA generativa, que en pocos años pasó de novedad a herramienta de uso diario.
+## Metodología
 
-La pregunta que guía este trabajo es: **¿qué impacto tienen las tendencias TIC emergentes en la educación y en la sociedad digital, y qué condiciones se necesitan para aprovecharlas?**
+Se realizó una investigación documental de tipo descriptivo. Las fuentes consultadas fueron documentos de la UNESCO, la Organización para la Cooperación y el Desarrollo Económicos (OCDE) y la Agencia de la Unión Europea para la Ciberseguridad (ENISA), informes del Higher Education Policy Institute (HEPI) y de Microsoft, y metaanálisis en revistas arbitradas, publicados entre 2023 y 2026.
 
-![Mapa de las cuatro tendencias TIC analizadas](tendencias.svg)
+El estudio tiene una limitación que conviene señalar: buena parte de los datos proviene de Europa y de países de ingresos altos, de modo que no pueden trasladarse sin reservas al contexto latinoamericano.
 
-*Figura 1. Tendencias analizadas en este artículo. Elaboración propia.*
+## Inteligencia artificial en la educación
 
-## 2. Metodología
+Una encuesta del HEPI (2026) a 1,054 estudiantes universitarios del Reino Unido encontró que el 95 % usa IA de alguna forma y que el 94 % emplea IA generativa en trabajos evaluados. En contraste, solo el 38 % indicó que su institución le proporciona herramientas de este tipo. El uso estudiantil ha avanzado con mayor rapidez que la respuesta institucional.
 
-Se realizó una investigación documental de carácter descriptivo. Se consultaron documentos de organismos internacionales (UNESCO, OCDE, ENISA), informes del sector (HEPI, Microsoft) y metaanálisis publicados en revistas académicas. Se priorizaron fuentes de 2023 a 2026. Una limitación es que buena parte de los datos proviene de Europa y de países de ingresos altos, por lo que no se pueden trasladar sin más a América Latina.
+El uso extendido no garantiza un mayor aprendizaje. Según la OCDE (2026), las herramientas de uso general mejoran el resultado de una tarea, pero la ventaja desaparece, o incluso se invierte, en los exámenes en que el estudiante no dispone de ellas. La organización advierte que delegar el razonamiento puede producir "pereza metacognitiva". Las herramientas diseñadas o utilizadas con intención pedagógica, en cambio, tienden a mostrar mejoras sostenidas.
 
-## 3. Inteligencia artificial en la educación
+En cuanto a orientación, la UNESCO publicó en 2023 una guía sobre IA generativa en educación e investigación, que recomienda validar las herramientas desde el punto de vista ético y pedagógico, proteger los datos y establecer límites de edad (Miao y Holmes, 2023). En 2024 presentó marcos de competencias en IA para estudiantes y docentes. El dirigido al profesorado organiza las competencias en cinco dimensiones y tres niveles de progresión (Miao y Cukurova, 2024).
 
-### 3.1 La normalización
+## Aprendizaje personalizado adaptativo
 
-En el Reino Unido, la encuesta del Higher Education Policy Institute a 1,054 estudiantes universitarios encontró que el 95 % usa IA de alguna forma y el 94 % emplea IA generativa en trabajos evaluados (HEPI, 2026). La misma encuesta indica que solo el 38 % señala que su institución le ofrece herramientas de IA. El uso avanzó más rápido que la respuesta institucional.
-
-### 3.2 Rendir más no siempre es aprender más
-
-La OCDE (2026) advierte que las herramientas de uso general mejoran el resultado de una tarea, pero esa ventaja desaparece, e incluso se invierte, en exámenes sin acceso a ellas. Delegar el razonamiento a un chatbot puede fomentar la "pereza metacognitiva". En cambio, las herramientas diseñadas o utilizadas con una intención pedagógica tienden a mostrar mejoras sostenidas.
-
-### 3.3 Marcos de referencia
-
-La UNESCO publicó en 2023 su primera guía mundial sobre IA generativa en educación e investigación, que pide validar las herramientas desde lo ético y lo pedagógico, proteger los datos y fijar límites de edad (Miao & Holmes, 2023). En 2024 añadió marcos de competencias en IA para estudiantes y para docentes. El marco docente organiza las competencias en cinco dimensiones y tres niveles de progresión (Miao & Cukurova, 2024).
-
-## 4. Aprendizaje personalizado adaptativo
-
-Un sistema adaptativo ajusta el contenido, la dificultad o el ritmo según las respuestas de cada estudiante. Su lógica es un ciclo continuo:
+Un sistema adaptativo modifica el contenido, la dificultad o el ritmo según las respuestas de cada estudiante. Su funcionamiento puede representarse como un ciclo (Figura 1).
 
 ![Ciclo del aprendizaje adaptativo](ciclo-adaptativo.svg)
 
-*Figura 2. Ciclo básico de un sistema de aprendizaje adaptativo. Elaboración propia.*
+<p align="center"><em>Figura 1.</em> Ciclo básico de un sistema de aprendizaje adaptativo. Elaboración propia.</p>
 
-Un metaanálisis de estudios publicados entre 2010 y 2022 comparó sistemas adaptativos con IA frente a intervenciones no adaptativas y halló un efecto positivo de mediano a grande en el aprendizaje cognitivo, con g = 0.70 (Wang et al., 2024). El resultado es alentador, aunque depende del diseño del sistema, del área de estudio y del acompañamiento docente.
+Wang et al. (2024) analizaron 45 estudios publicados entre 2010 y 2022 y hallaron que los sistemas adaptativos con IA producen un efecto positivo de mediano a grande en el aprendizaje cognitivo (g = 0.70), en comparación con intervenciones no adaptativas. El efecto varió según el nivel educativo, la disciplina, la duración y el diseño del estudio, por lo que no puede esperarse el mismo resultado en cualquier aula.
 
-**Riesgos:** estos sistemas recogen muchos datos de los estudiantes, sus algoritmos pueden reproducir sesgos y un itinerario demasiado individual puede reducir el trabajo colaborativo.
+Su aplicación plantea además algunos riesgos. Estos sistemas recogen una cantidad considerable de datos personales, sus algoritmos pueden reproducir sesgos y un itinerario demasiado individual puede restar espacio al trabajo colaborativo.
 
-## 5. Realidad extendida
+## Realidad extendida
 
-La realidad extendida (XR) agrupa la realidad virtual (RV), la realidad aumentada (RA) y la realidad mixta (RM).
+El término realidad extendida agrupa la realidad virtual, que sumerge al usuario en un entorno digital; la realidad aumentada, que superpone elementos digitales al entorno físico; y la realidad mixta, en la que objetos reales y digitales interactúan.
 
-| Tecnología | Qué hace | Ejemplo educativo |
+Un metaanálisis de 37 estudios en ciencias e ingeniería encontró un efecto positivo moderado de la realidad virtual sobre las habilidades prácticas (g = 0.477). La mayor mejora se observó en estudiantes de medicina, y los resultados fueron superiores cuando la práctica virtual se combinó con métodos tradicionales (Yang et al., 2024). Estos datos respaldan su uso como complemento, en especial cuando practicar en condiciones reales es costoso o peligroso. El precio del equipo, su mantenimiento y la preparación del profesorado siguen siendo obstáculos importantes.
+
+## Ciberseguridad
+
+La dependencia de plataformas en línea aumenta la exposición de las instituciones educativas. Microsoft (2025) sitúa a la investigación y el ámbito académico, junto con el gobierno y las tecnologías de la información, entre los sectores más afectados por las ciberamenazas, y señala que muchas de estas organizaciones operan con sistemas antiguos y equipos informáticos reducidos. En el ámbito europeo, ENISA (2025) examinó 4,875 incidentes ocurridos entre julio de 2024 y junio de 2025 e identificó el *ransomware* como la amenaza de mayor impacto.
+
+Frente a este panorama, una comunidad educativa puede adoptar medidas básicas: activar la autenticación multifactor, emplear contraseñas distintas para cada servicio, mantener los equipos actualizados y conservar copias de seguridad fuera de línea. A ello debe sumarse la capacitación de estudiantes, docentes y personal administrativo para reconocer intentos de *phishing*, así como la recolección de los datos estrictamente necesarios.
+
+## Impacto en la sociedad digital
+
+La Tabla 1 resume las oportunidades y los riesgos de cada tendencia.
+
+*Tabla 1.* Síntesis de las tendencias analizadas
+
+| Tendencia | Oportunidad | Riesgo |
 |---|---|---|
-| Realidad virtual | Sumerge al usuario en un entorno digital | Practicar en un laboratorio simulado |
-| Realidad aumentada | Superpone elementos digitales al entorno real | Ver un órgano en 3D sobre el pupitre |
-| Realidad mixta | Permite que objetos reales y digitales interactúen | Ensayar el armado de un equipo con guías en 3D |
+| IA generativa | Tutoría y retroalimentación | Dependencia y deshonestidad académica |
+| Aprendizaje adaptativo | Atención a distintos ritmos | Sesgos y uso indebido de datos |
+| Realidad extendida | Práctica segura y repetible | Costo y desigualdad de acceso |
+| Ciberseguridad | Confianza en los servicios digitales | Robo y secuestro de información |
 
-Un metaanálisis de 37 estudios en ciencias e ingeniería encontró un efecto positivo moderado de la RV sobre las habilidades prácticas, con g = 0.477. La mayor mejora se observó en estudiantes de medicina, y los mejores resultados aparecieron al combinar la práctica en RV con métodos tradicionales (Yang et al., 2024). La RV sirve como complemento, sobre todo donde practicar en la realidad es caro o peligroso. Sus barreras principales son el costo del equipo, el mantenimiento y la preparación de los docentes.
+Sus efectos alcanzan también el mundo del trabajo, donde se valora cada vez más la capacidad de verificar información, usar la IA con criterio y proteger la identidad digital. Al mismo tiempo, existe el peligro de ampliar la brecha digital, ya que quien carece de conectividad, equipo o formación queda en desventaja.
 
-## 6. Ciberseguridad
+## Conclusiones
 
-Cuanto más depende la educación de plataformas en línea, más expuesta queda. El informe de Microsoft (2025) ubica a la investigación y el mundo académico, junto con el gobierno y las tecnologías de la información, entre los sectores más afectados por ciberamenazas, y señala que muchas de estas instituciones trabajan con sistemas antiguos y equipos de informática pequeños. A escala europea, ENISA (2025) analizó 4,875 incidentes entre julio de 2024 y junio de 2025 e identificó al *ransomware* como la amenaza de mayor impacto.
+La IA forma parte de la vida académica, y la discusión pendiente es cómo utilizarla sin que el estudiante deje de razonar por cuenta propia. Esto obliga a revisar las actividades y las formas de evaluación.
 
-Medidas básicas para una comunidad educativa:
+La evidencia sobre el aprendizaje adaptativo y la realidad virtual es favorable, aunque sus resultados dependen del diseño pedagógico. Ninguna de las dos tecnologías sustituye al docente.
 
-- Activar la autenticación multifactor en las cuentas institucionales.
-- Usar un gestor de contraseñas y no repetir claves.
-- Actualizar sistemas y equipos.
-- Mantener copias de seguridad fuera de línea y probar su restauración.
-- Enseñar a reconocer el *phishing* a estudiantes, docentes y personal.
-- Recoger solo los datos personales necesarios.
+La ciberseguridad condiciona el aprovechamiento de las demás y debe tratarse como una competencia básica. Antes de incorporar nuevas herramientas, las instituciones necesitan políticas claras, formación del profesorado y medidas que garanticen el acceso. Un camino razonable es comenzar con proyectos pequeños, medir sus resultados y ampliar los que demuestren utilidad.
 
-## 7. Impacto en la sociedad digital
-
-| Tendencia | Oportunidad | Riesgo | Condición para aprovecharla |
-|---|---|---|---|
-| IA generativa | Tutoría y retroalimentación | Dependencia y deshonestidad académica | Evaluaciones que midan el razonamiento propio |
-| Aprendizaje adaptativo | Atención a distintos ritmos | Sesgos y uso de datos | Transparencia y supervisión docente |
-| Realidad extendida | Práctica segura y repetible | Costo y desigualdad de acceso | Integración en el plan de estudios |
-| Ciberseguridad | Confianza en los servicios digitales | Robo y secuestro de datos | Formación y protocolos de respuesta |
-
-Fuera del aula, estas tendencias cambian las competencias que pide el trabajo: saber verificar información, usar la IA con criterio y proteger la identidad digital. También pueden ampliar la brecha digital, porque quien no tiene conectividad, equipos o formación queda en desventaja doble.
-
-## 8. Conclusiones
-
-1. La IA ya es parte de la vida académica. La discusión útil no es si se permite, sino cómo se usa para que el estudiante siga pensando.
-2. La evidencia sobre aprendizaje adaptativo y realidad virtual es positiva, pero sus efectos dependen del diseño pedagógico y no sustituyen al docente.
-3. La ciberseguridad es una condición para todo lo anterior y debe enseñarse como competencia básica.
-4. Las instituciones necesitan políticas claras, formación docente y equidad de acceso antes de sumar más herramientas.
-
-**Recomendación:** empezar con un proyecto pequeño, con un objetivo de aprendizaje definido, medir sus resultados y ampliar solo lo que funcione.
-
-## 9. Referencias
+## Referencias
 
 European Union Agency for Cybersecurity. (2025). *ENISA threat landscape 2025*. https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025
 
