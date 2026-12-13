@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Ciclo: el estudiante responde, el sistema analiza, adapta y retroalimenta">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect width="760" height="230" rx="14" fill="#f6f8fa"/>
+  <g stroke="#57606a" stroke-width="2.5" fill="none" marker-end="url(#f)">
+    <path d="M170 85 H207"/>
+    <path d="M360 85 H397"/>
+    <path d="M550 85 H587"/>
+    <path d="M665 120 V180 H95 V124"/>
+  </g>
+  <g fill="#1a7f37">
+    <rect x="20" y="50" width="150" height="70" rx="10"/>
+    <rect x="210" y="50" width="150" height="70" rx="10"/>
+    <rect x="400" y="50" width="150" height="70" rx="10"/>
+    <rect x="590" y="50" width="150" height="70" rx="10"/>
+  </g>
+  <g fill="#fff" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="95" y="82">1. El alumno</text><text x="95" y="103">responde</text>
+    <text x="285" y="82">2. El sistema</text><text x="285" y="103">analiza</text>
+    <text x="475" y="82">3. Ajusta nivel</text><text x="475" y="103">y contenido</text>
+    <text x="665" y="82">4. Devuelve</text><text x="665" y="103">retroalimentación</text>
+  </g>
+  <text x="380" y="207" fill="#57606a" font-size="14" text-anchor="middle">El ciclo se repite con cada nueva respuesta, bajo supervisión del docente</text>
+</svg>
