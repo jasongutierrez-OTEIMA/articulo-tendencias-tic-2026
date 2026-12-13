@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" font-family="Georgia, Times New Roman, serif" role="img" aria-label="Estudiante programando en una computadora portátil con un asistente de IA">
+
+<ellipse cx="320" cy="232" rx="290" ry="14" fill="#e4e8ee"/>
+<g stroke="#1f3553" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="112" cy="92" r="30" fill="#fff"/>
+ <path d="M82 88 Q86 52 118 58 Q146 62 142 92 Q128 74 82 88Z" fill="#1f3553"/>
+ <path d="M60 228 Q62 140 112 134 Q158 138 172 190 L226 204" fill="#fff"/>
+ <rect x="230" y="60" width="220" height="146" rx="10" fill="#1f3553"/>
+ <path d="M205 208 H475 L462 228 H218 Z" fill="#fff"/>
+ <path d="M470 52 h130 a12 12 0 0 1 12 12 v58 a12 12 0 0 1 -12 12 h-92 l-24 22 l4 -22 h-18 a12 12 0 0 1 -12 -12 v-58 a12 12 0 0 1 12 -12z" fill="#fff"/>
+</g>
+<g stroke-width="6" stroke-linecap="round">
+ <path d="M254 90 H318" stroke="#fff"/><path d="M274 112 H372" stroke="#9fb4d6"/><path d="M274 134 H344" stroke="#9fb4d6"/><path d="M294 156 H412" stroke="#fff"/><path d="M254 178 H300" stroke="#9fb4d6"/>
+ <path d="M480 76 H580" stroke="#1f3553"/><path d="M480 94 H592" stroke="#b9c0cc"/><path d="M480 112 H552" stroke="#b9c0cc"/>
+</g>
+<text x="190" y="66" font-size="34" fill="#1f3553">?</text>
+</svg>

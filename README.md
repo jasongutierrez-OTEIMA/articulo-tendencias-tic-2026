@@ -3,6 +3,7 @@
 <p class="etiqueta">Tema</p>
 <h1>La inteligencia artificial en la formación de estudiantes de programación</h1>
 <p class="ejes">Nuevas tendencias TIC en la educación y la sociedad digital</p>
+<p><img src="portada.svg" alt="Estudiante programando con un asistente de IA"></p>
 <p class="etiqueta">Integrantes</p>
 <p class="nombres">Edwin Sire · Anthony Pinto · Jason Gutierrez</p>
 <p class="fecha">Diciembre de 2026</p>
@@ -28,11 +29,15 @@ Se realizó una investigación documental de tipo descriptivo con estudios sobre
 
 > **Idea principal:** La mayoría de los desarrolladores usa IA, pero pocos confían en que acierte.
 
-Quien estudia programación se prepara para un oficio donde la IA ya es común. Según la encuesta de Stack Overflow (2025), el 80 % de los desarrolladores usa herramientas de IA en su trabajo, pero solo el 29 % confía en la exactitud de sus respuestas (Figura 1). Saber revisar el código es, por tanto, tan necesario como saber pedirlo.
+Quien estudia programación se prepara para un oficio donde la IA ya es común. Según la encuesta de Stack Overflow (2025), el 80 % de los desarrolladores usa herramientas de IA en su trabajo, pero solo el 29 % confía en la exactitud de sus respuestas (Figura 1). Saber revisar el código es, por tanto, tan necesario como saber pedirlo. La Figura 2 muestra un caso sencillo: una función que parece correcta y falla con una lista vacía.
 
 ![Uso y confianza en la IA entre desarrolladores](uso-ia.svg?v=2)
 
 <p align="center"><em>Figura 1.</em> Uso y confianza en la IA entre desarrolladores. Elaboración propia con datos de Stack Overflow (2025).</p>
+
+![Código que falla con una lista vacía](revisar-codigo.svg)
+
+<p align="center"><em>Figura 2.</em> Ejemplo de una sugerencia que debe revisarse antes de usarse. Elaboración propia.</p>
 
 ## Beneficios para aprender a programar
 
@@ -44,25 +49,27 @@ Becker et al. (2023) señalan que estas herramientas pueden ayudar a los princip
 
 > **Idea principal:** El mayor riesgo es creer que se sabe programar cuando quien resolvió el ejercicio fue la herramienta.
 
-Prather et al. (2024) observaron a 21 estudiantes principiantes mientras programaban con IA. Aunque 20 completaron el ejercicio, hubo una diferencia clara: los más preparados usaron la IA para escribir código que ya habían pensado y descartaron las sugerencias erróneas; los que tenían dificultades las arrastraron y terminaron con una ilusión de competencia. Becker et al. (2023) advierten además sobre la dependencia excesiva y sobre código generado que resulta difícil de leer y depurar.
+Prather et al. (2024) observaron a 21 estudiantes principiantes mientras programaban con IA. Aunque 20 completaron el ejercicio, hubo una diferencia clara: los más preparados usaron la IA para escribir código que ya habían pensado y descartaron las sugerencias erróneas; los que tenían dificultades las arrastraron y terminaron con una ilusión de competencia (Figura 3). Becker et al. (2023) advierten además sobre la dependencia excesiva y sobre código generado que resulta difícil de leer y depurar.
 
 En la misma línea, la OCDE (2026) advierte que las herramientas de uso general mejoran el resultado de una tarea, pero la ventaja desaparece, o incluso se invierte, cuando el estudiante ya no dispone de ellas.
+
+![Dos formas de usar la IA](dos-caminos.svg)
+
+<p align="center"><em>Figura 3.</em> Dos formas de usar la IA al aprender a programar. Elaboración propia a partir de Prather et al. (2024).</p>
 
 ## Cómo usar la IA para aprender
 
 > **Idea principal:** Primero pensar, después preguntar, y al final poder explicar cada línea.
 
-A partir de la evidencia anterior se propone la siguiente rutina (Figura 2).
+A partir de la evidencia anterior se propone la siguiente rutina (Figura 4).
 
 ![Rutina para usar la IA al aprender a programar](ciclo-adaptativo.svg?v=2)
 
-<p align="center"><em>Figura 2.</em> Rutina propuesta para aprender a programar con ayuda de la IA. Elaboración propia.</p>
+<p align="center"><em>Figura 4.</em> Rutina propuesta para aprender a programar con ayuda de la IA. Elaboración propia.</p>
 
 Se recomienda además pedir explicaciones y pistas antes que soluciones completas, probar el código con casos distintos y practicar con regularidad sin asistente. La UNESCO recomienda validar estas herramientas con criterio ético y pedagógico y proteger los datos (Miao y Holmes, 2023), por lo que no conviene pegar en ellas contraseñas, claves ni información personal.
 
 ## Material audiovisual
-
-Como complemento, se recomienda el siguiente video de UNESCO IESALC sobre la IA en la educación superior. Se abre en YouTube al seleccionar la imagen.
 
 [![Video: Inteligencia artificial en la educación superior](https://i.ytimg.com/vi/IWk7xfJ7goI/hqdefault.jpg)](https://www.youtube.com/watch?v=IWk7xfJ7goI)
 

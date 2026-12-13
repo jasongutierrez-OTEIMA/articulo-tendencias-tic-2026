@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="Georgia, Times New Roman, serif" role="img" aria-label="Dos caminos: quien planifica y revisa avanza; quien copia sin entender cree que avanza">
+
+<g stroke="#1f3553" stroke-width="3" fill="none" stroke-linejoin="round">
+ <path d="M30 240 H100 V200 H170 V160 H240 V120 H320"/>
+ <path d="M400 240 H690" />
+ <path d="M440 240 C440 110 640 110 640 236" stroke-dasharray="8 8"/>
+ <path d="M630 222 L640 238 L651 222"/>
+</g>
+<g fill="#1f3553">
+ <circle cx="282" cy="76" r="13"/><path d="M262 120 Q264 92 282 92 Q300 92 302 120Z"/>
+ <path d="M318 62 V120" stroke="#1f3553" stroke-width="3"/><path d="M318 62 L348 72 L318 84Z"/>
+ <circle cx="440" cy="196" r="13"/><path d="M420 240 Q422 212 440 212 Q458 212 460 240Z"/>
+</g>
+<g fill="#fff" stroke="#1f3553" stroke-width="2"><ellipse cx="540" cy="70" rx="100" ry="38"/><circle cx="478" cy="122" r="9"/><circle cx="460" cy="148" r="5"/></g>
+<g font-size="16" text-anchor="middle" fill="#1f3553"><text x="540" y="67">"Ya sé hacerlo"</text><text x="540" y="88" font-size="13" font-style="italic">ilusión de competencia</text></g>
+<g font-size="16" text-anchor="middle" fill="#111"><text x="175" y="272">Planifica, pregunta y revisa</text><text x="545" y="272">Copia sin entender</text></g>
+</svg>
