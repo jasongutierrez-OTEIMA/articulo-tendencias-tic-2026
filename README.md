@@ -2,6 +2,8 @@
 
 # Nuevas tendencias TIC en la educación y la sociedad digital
 
+<p align="center"><strong>Integrantes</strong><br>Edwin Sire<br>Anthony Pinto<br>Jason Gutierrez</p>
+
 <p align="center">Diciembre de 2026</p>
 
 ## Resumen
@@ -83,6 +85,14 @@ La Tabla 1 resume las oportunidades y los riesgos de cada tendencia.
 
 Sus efectos alcanzan también el mundo del trabajo, donde se valora cada vez más la capacidad de verificar información, usar la IA con criterio y proteger la identidad digital. Al mismo tiempo, existe el peligro de ampliar la brecha digital, ya que quien carece de conectividad, equipo o formación queda en desventaja.
 
+## Material audiovisual
+
+Como complemento, se recomienda el siguiente video de UNESCO IESALC sobre la inteligencia artificial en la educación superior. Se abre en YouTube al seleccionar la imagen.
+
+[![Video: Inteligencia artificial en la educación superior](https://i.ytimg.com/vi/IWk7xfJ7goI/hqdefault.jpg)](https://www.youtube.com/watch?v=IWk7xfJ7goI)
+
+<p align="center"><a href="https://www.youtube.com/watch?v=IWk7xfJ7goI">Inteligencia artificial en la educación superior: una agenda urgente para la transformación</a></p>
+
 ## Conclusiones
 
 La IA forma parte de la vida académica, y la discusión pendiente es cómo utilizarla sin que el estudiante deje de razonar por cuenta propia. Esto obliga a revisar las actividades y las formas de evaluación.
@@ -104,6 +114,8 @@ Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and rese
 Microsoft. (2025). *Microsoft Digital Defense Report 2025*. https://www.microsoft.com/en-us/corporate-responsibility/cybersecurity/microsoft-digital-defense-report-2025/
 
 Organisation for Economic Co-operation and Development. (2026). *OECD Digital Education Outlook 2026*. OECD Publishing. https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html
+
+UNESCO IESALC. (s. f.). *Inteligencia artificial en la educación superior: una agenda urgente para la transformación* [Video]. YouTube. https://www.youtube.com/watch?v=IWk7xfJ7goI
 
 Wang, X., Huang, R. T., Sommer, M., Pei, B., Shidfar, P., Rehman, M. S., Ritzhaupt, A. D., & Martin, F. (2024). The efficacy of artificial intelligence-enabled adaptive learning systems from 2010 to 2022 on learner outcomes: A meta-analysis. *Journal of Educational Computing Research, 62*(6), 1348–1383. https://doi.org/10.1177/07356331241240459
 
