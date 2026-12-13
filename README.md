@@ -1,7 +1,7 @@
 <div class="portada" align="center">
 <p class="universidad">Universidad Tecnológica OTEIMA · Trabajo de investigación</p>
 <p class="etiqueta">Tema</p>
-<h1>La inteligencia artificial en la educación</h1>
+<h1>La inteligencia artificial en la formación de estudiantes de programación</h1>
 <p class="ejes">Nuevas tendencias TIC en la educación y la sociedad digital</p>
 <p class="etiqueta">Integrantes</p>
 <p class="nombres">Edwin Sire · Anthony Pinto · Jason Gutierrez</p>
@@ -10,65 +10,59 @@
 
 ## Resumen
 
-El presente trabajo examina el uso de la inteligencia artificial (IA) en la educación: cuánto se utiliza, qué efectos tiene en el aprendizaje, qué riesgos plantea y qué orientaciones existen para aplicarla. Se basa en una revisión de informes internacionales y de un metaanálisis. La evidencia consultada indica que la IA puede favorecer el aprendizaje cuando responde a un propósito pedagógico, y que su incorporación exige formación docente, protección de datos y acceso equitativo.
+El presente trabajo examina cómo la inteligencia artificial (IA) generativa afecta a quienes estudian informática o programación. Se basa en una revisión de estudios sobre programadores principiantes, una encuesta a desarrolladores y documentos de organismos internacionales. La evidencia consultada indica que los asistentes de código pueden ayudar a aprender, pero que sus beneficios no se reparten por igual: quien ya entiende lo que quiere programar avanza más, mientras que quien tiene dificultades puede creer que sabe más de lo que sabe.
 
-*Palabras clave:* inteligencia artificial, educación, aprendizaje adaptativo, formación docente, sociedad digital.
+*Palabras clave:* inteligencia artificial, programación, informática, asistentes de código, aprendizaje.
 
 ## Introducción
 
-> **Idea principal:** La IA ya es parte diaria del estudio; queremos saber si ayuda a aprender y qué hace falta para usarla bien.
+> **Idea principal:** La IA ya escribe código; queremos saber si eso ayuda o perjudica a quien está aprendiendo a programar.
 
-La inteligencia artificial generativa, capaz de producir textos, imágenes y respuestas a partir de instrucciones, pasó en pocos años a ser una herramienta cotidiana para estudiantes y docentes. Esto cambia la forma de buscar información, redactar, practicar y evaluar.
-
-Este trabajo busca responder qué efectos tiene la IA en la educación y qué condiciones se requieren para aprovecharla.
+Los asistentes de IA pueden generar, completar y explicar código a partir de instrucciones en lenguaje natural. Para un estudiante esto significa ayuda inmediata, pero también la posibilidad de entregar un programa que no comprende. Este trabajo busca responder qué efectos tienen estas herramientas en el aprendizaje de la programación y cómo conviene usarlas.
 
 ## Metodología
 
-Se realizó una investigación documental de tipo descriptivo. Se consultaron documentos de la UNESCO y de la Organización para la Cooperación y el Desarrollo Económicos (OCDE), una encuesta del Higher Education Policy Institute (HEPI) y un metaanálisis publicado en una revista académica, entre 2023 y 2026. Una limitación es que buena parte de los datos proviene de países de ingresos altos, por lo que no pueden trasladarse sin reservas a América Latina.
+Se realizó una investigación documental de tipo descriptivo con estudios sobre estudiantes principiantes presentados en congresos de computación, una encuesta a desarrolladores y documentos de la UNESCO y la OCDE, publicados entre 2023 y 2026. Una limitación es que los estudios citados usan muestras pequeñas o particulares, por lo que sus resultados no pueden generalizarse a todos los estudiantes.
 
-## El uso de la IA entre los estudiantes
+## La IA en la profesión
 
-> **Idea principal:** Casi todos los estudiantes encuestados usan IA, pero pocas instituciones les ofrecen herramientas.
+> **Idea principal:** La mayoría de los desarrolladores usa IA, pero pocos confían en que acierte.
 
-Una encuesta del HEPI (2026) a 1,054 estudiantes universitarios del Reino Unido encontró que el 95 % usa IA de alguna forma y que el 94 % emplea IA generativa en trabajos evaluados. En contraste, solo el 38 % indicó que su institución le proporciona herramientas de este tipo (Figura 1).
+Quien estudia programación se prepara para un oficio donde la IA ya es común. Según la encuesta de Stack Overflow (2025), el 80 % de los desarrolladores usa herramientas de IA en su trabajo, pero solo el 29 % confía en la exactitud de sus respuestas (Figura 1). Saber revisar el código es, por tanto, tan necesario como saber pedirlo.
 
-![Uso de IA entre universitarios del Reino Unido](uso-ia.svg)
+![Uso y confianza en la IA entre desarrolladores](uso-ia.svg?v=2)
 
-<p align="center"><em>Figura 1.</em> Uso de IA y apoyo institucional entre universitarios del Reino Unido. Elaboración propia con datos de HEPI (2026).</p>
+<p align="center"><em>Figura 1.</em> Uso y confianza en la IA entre desarrolladores. Elaboración propia con datos de Stack Overflow (2025).</p>
 
-## Efectos en el aprendizaje
+## Beneficios para aprender a programar
 
-> **Idea principal:** Entregar mejores tareas con IA no significa haber aprendido más.
+> **Idea principal:** Un asistente de código puede ayudar a avanzar sin que necesariamente se olvide lo aprendido.
 
-Según la OCDE (2026), las herramientas de uso general mejoran el resultado de una tarea, pero la ventaja desaparece, o incluso se invierte, en los exámenes en que el estudiante no dispone de ellas. La organización advierte que delegar el razonamiento puede producir "pereza metacognitiva", es decir, dejar de revisar y pensar el propio aprendizaje. Las herramientas diseñadas o utilizadas con intención pedagógica, en cambio, tienden a mostrar mejoras sostenidas.
-
-## Aprendizaje adaptativo con IA
-
-> **Idea principal:** El sistema ajusta la dificultad según lo que responde cada estudiante.
-
-Una de las aplicaciones de la IA son los sistemas adaptativos, que modifican el contenido, la dificultad o el ritmo según las respuestas de cada persona (Figura 2).
-
-![Ciclo del aprendizaje adaptativo](ciclo-adaptativo.svg)
-
-<p align="center"><em>Figura 2.</em> Ciclo básico de un sistema de aprendizaje adaptativo. Elaboración propia.</p>
-
-Wang et al. (2024) analizaron 45 estudios publicados entre 2010 y 2022 y hallaron que los sistemas adaptativos con IA producen un efecto positivo de mediano a grande en el aprendizaje cognitivo (g = 0.70), en comparación con intervenciones no adaptativas. El efecto varió según el nivel educativo, la disciplina, la duración y el diseño del estudio.
+Becker et al. (2023) señalan que estas herramientas pueden ayudar a los principiantes a aprender a programar con más rapidez y eficiencia. En un experimento con 69 principiantes de 10 a 17 años, usar un generador de código no perjudicó la retención de lo aprendido, y quienes tenían más conocimientos previos parecían sacarle mayor provecho (Kazemitabaar et al., 2023).
 
 ## Riesgos
 
-> **Idea principal:** Los principales riesgos son la dependencia, la deshonestidad académica, el uso de datos y la desigualdad.
+> **Idea principal:** El mayor riesgo es creer que se sabe programar cuando quien resolvió el ejercicio fue la herramienta.
 
-El primer riesgo es que el estudiante deje de razonar por cuenta propia o presente como suyo un trabajo generado por una herramienta. El segundo se relaciona con la privacidad, pues estos sistemas pueden recoger datos personales, y con los sesgos que sus algoritmos pueden reproducir. El tercero es la brecha digital: quien carece de conectividad, equipo o formación queda en desventaja.
+Prather et al. (2024) observaron a 21 estudiantes principiantes mientras programaban con IA. Aunque 20 completaron el ejercicio, hubo una diferencia clara: los más preparados usaron la IA para escribir código que ya habían pensado y descartaron las sugerencias erróneas; los que tenían dificultades las arrastraron y terminaron con una ilusión de competencia. Becker et al. (2023) advierten además sobre la dependencia excesiva y sobre código generado que resulta difícil de leer y depurar.
 
-## Orientaciones de la UNESCO
+En la misma línea, la OCDE (2026) advierte que las herramientas de uso general mejoran el resultado de una tarea, pero la ventaja desaparece, o incluso se invierte, cuando el estudiante ya no dispone de ellas.
 
-> **Idea principal:** Antes de usar una herramienta hay que revisarla, proteger los datos y preparar a docentes y estudiantes.
+## Cómo usar la IA para aprender
 
-En 2023 la UNESCO publicó una guía sobre IA generativa en educación e investigación, que recomienda validar las herramientas desde el punto de vista ético y pedagógico, proteger los datos y establecer límites de edad (Miao y Holmes, 2023). En 2024 presentó marcos de competencias en IA para estudiantes y docentes. El dirigido al profesorado organiza las competencias en cinco dimensiones y tres niveles de progresión (Miao y Cukurova, 2024).
+> **Idea principal:** Primero pensar, después preguntar, y al final poder explicar cada línea.
+
+A partir de la evidencia anterior se propone la siguiente rutina (Figura 2).
+
+![Rutina para usar la IA al aprender a programar](ciclo-adaptativo.svg?v=2)
+
+<p align="center"><em>Figura 2.</em> Rutina propuesta para aprender a programar con ayuda de la IA. Elaboración propia.</p>
+
+Se recomienda además pedir explicaciones y pistas antes que soluciones completas, probar el código con casos distintos y practicar con regularidad sin asistente. La UNESCO recomienda validar estas herramientas con criterio ético y pedagógico y proteger los datos (Miao y Holmes, 2023), por lo que no conviene pegar en ellas contraseñas, claves ni información personal.
 
 ## Material audiovisual
 
-Como complemento, se recomienda el siguiente video de UNESCO IESALC. Se abre en YouTube al seleccionar la imagen.
+Como complemento, se recomienda el siguiente video de UNESCO IESALC sobre la IA en la educación superior. Se abre en YouTube al seleccionar la imagen.
 
 [![Video: Inteligencia artificial en la educación superior](https://i.ytimg.com/vi/IWk7xfJ7goI/hqdefault.jpg)](https://www.youtube.com/watch?v=IWk7xfJ7goI)
 
@@ -76,22 +70,24 @@ Como complemento, se recomienda el siguiente video de UNESCO IESALC. Se abre en 
 
 ## Conclusiones
 
-> **Idea principal:** La IA ayuda si tiene un objetivo de aprendizaje; no reemplaza al docente ni el razonamiento propio.
+> **Idea principal:** La IA es un buen apoyo para quien razona, y un mal reemplazo para quien todavía no sabe.
 
-La IA forma parte de la vida académica, y la discusión pendiente es cómo utilizarla sin que el estudiante deje de razonar. Esto obliga a revisar las actividades y las formas de evaluación.
+La IA ya forma parte del trabajo de programar, de modo que aprender a usarla es parte de la formación en informática. Sus beneficios dependen de los conocimientos previos y de la forma de uso.
 
-La evidencia sobre el aprendizaje adaptativo es favorable, aunque depende del diseño pedagógico. Antes de incorporar más herramientas, las instituciones necesitan reglas claras, formación del profesorado, protección de datos y medidas que garanticen el acceso.
+Los estudiantes necesitan seguir dominando los fundamentos para juzgar lo que la herramienta propone. A las instituciones les corresponde enseñar ese uso crítico y evaluar que cada quien pueda explicar su propio código.
 
 ## Referencias
 
-Higher Education Policy Institute. (2026). *Student Generative Artificial Intelligence Survey 2026* (HEPI Report 199). https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/
+Becker, B. A., Denny, P., Finnie-Ansley, J., Luxton-Reilly, A., Prather, J., & Santos, E. A. (2023). Programming is hard - or at least it used to be: Educational opportunities and challenges of AI code generation. *Proceedings of the 54th ACM Technical Symposium on Computer Science Education*, 500–506. https://doi.org/10.1145/3545945.3569759
 
-Miao, F., & Cukurova, M. (2024). *AI competency framework for teachers*. UNESCO. https://discovery-pp.ucl.ac.uk/id/eprint/10196729
+Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D., & Grossman, T. (2023). Studying the effect of AI code generators on supporting novice learners in introductory programming. *Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems*. https://doi.org/10.1145/3544548.3580919
 
 Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. UNESCO. https://discovery-pp.ucl.ac.uk/id/eprint/10176438
 
 Organisation for Economic Co-operation and Development. (2026). *OECD Digital Education Outlook 2026*. OECD Publishing. https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html
 
-UNESCO IESALC. (s. f.). *Inteligencia artificial en la educación superior: una agenda urgente para la transformación* [Video]. YouTube. https://www.youtube.com/watch?v=IWk7xfJ7goI
+Prather, J., Reeves, B. N., Leinonen, J., MacNeil, S., Randrianasolo, A. S., Becker, B. A., Kimmel, B., Wright, J., & Briggs, B. (2024). *The widening gap: The benefits and harms of generative AI for novice programmers*. arXiv. https://arxiv.org/abs/2405.17739
 
-Wang, X., Huang, R. T., Sommer, M., Pei, B., Shidfar, P., Rehman, M. S., Ritzhaupt, A. D., & Martin, F. (2024). The efficacy of artificial intelligence-enabled adaptive learning systems from 2010 to 2022 on learner outcomes: A meta-analysis. *Journal of Educational Computing Research, 62*(6), 1348–1383. https://doi.org/10.1177/07356331241240459
+Stack Overflow. (2025). *Developers remain willing but reluctant to use AI: The 2025 Developer Survey results are here*. https://stackoverflow.blog/2025/12/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/
+
+UNESCO IESALC. (s. f.). *Inteligencia artificial en la educación superior: una agenda urgente para la transformación* [Video]. YouTube. https://www.youtube.com/watch?v=IWk7xfJ7goI
