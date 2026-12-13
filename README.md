@@ -1,6 +1,6 @@
-<p align="center">Universidad Tecnológica OTEIMA<br>Trabajo de investigación</p>
-
 # Nuevas tendencias TIC en la educación y la sociedad digital
+
+<p align="center">Universidad Tecnológica OTEIMA<br>Trabajo de investigación</p>
 
 <p align="center"><strong>Integrantes</strong><br>Edwin Sire<br>Anthony Pinto<br>Jason Gutierrez</p>
 
