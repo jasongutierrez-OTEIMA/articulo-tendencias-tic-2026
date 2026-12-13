@@ -24,7 +24,11 @@ El estudio tiene una limitación que conviene señalar: buena parte de los datos
 
 ## Inteligencia artificial en la educación
 
-Una encuesta del HEPI (2026) a 1,054 estudiantes universitarios del Reino Unido encontró que el 95 % usa IA de alguna forma y que el 94 % emplea IA generativa en trabajos evaluados. En contraste, solo el 38 % indicó que su institución le proporciona herramientas de este tipo. El uso estudiantil ha avanzado con mayor rapidez que la respuesta institucional.
+Una encuesta del HEPI (2026) a 1,054 estudiantes universitarios del Reino Unido encontró que el 95 % usa IA de alguna forma y que el 94 % emplea IA generativa en trabajos evaluados. En contraste, solo el 38 % indicó que su institución le proporciona herramientas de este tipo. El uso estudiantil ha avanzado con mayor rapidez que la respuesta institucional (Figura 1).
+
+![Uso de IA entre universitarios del Reino Unido](uso-ia.svg)
+
+<p align="center"><em>Figura 1.</em> Uso de IA y apoyo institucional entre universitarios del Reino Unido. Elaboración propia con datos de HEPI (2026).</p>
 
 El uso extendido no garantiza un mayor aprendizaje. Según la OCDE (2026), las herramientas de uso general mejoran el resultado de una tarea, pero la ventaja desaparece, o incluso se invierte, en los exámenes en que el estudiante no dispone de ellas. La organización advierte que delegar el razonamiento puede producir "pereza metacognitiva". Las herramientas diseñadas o utilizadas con intención pedagógica, en cambio, tienden a mostrar mejoras sostenidas.
 
@@ -32,11 +36,11 @@ En cuanto a orientación, la UNESCO publicó en 2023 una guía sobre IA generati
 
 ## Aprendizaje personalizado adaptativo
 
-Un sistema adaptativo modifica el contenido, la dificultad o el ritmo según las respuestas de cada estudiante. Su funcionamiento puede representarse como un ciclo (Figura 1).
+Un sistema adaptativo modifica el contenido, la dificultad o el ritmo según las respuestas de cada estudiante. Su funcionamiento puede representarse como un ciclo (Figura 2).
 
 ![Ciclo del aprendizaje adaptativo](ciclo-adaptativo.svg)
 
-<p align="center"><em>Figura 1.</em> Ciclo básico de un sistema de aprendizaje adaptativo. Elaboración propia.</p>
+<p align="center"><em>Figura 2.</em> Ciclo básico de un sistema de aprendizaje adaptativo. Elaboración propia.</p>
 
 Wang et al. (2024) analizaron 45 estudios publicados entre 2010 y 2022 y hallaron que los sistemas adaptativos con IA producen un efecto positivo de mediano a grande en el aprendizaje cognitivo (g = 0.70), en comparación con intervenciones no adaptativas. El efecto varió según el nivel educativo, la disciplina, la duración y el diseño del estudio, por lo que no puede esperarse el mismo resultado en cualquier aula.
 
@@ -48,9 +52,19 @@ El término realidad extendida agrupa la realidad virtual, que sumerge al usuari
 
 Un metaanálisis de 37 estudios en ciencias e ingeniería encontró un efecto positivo moderado de la realidad virtual sobre las habilidades prácticas (g = 0.477). La mayor mejora se observó en estudiantes de medicina, y los resultados fueron superiores cuando la práctica virtual se combinó con métodos tradicionales (Yang et al., 2024). Estos datos respaldan su uso como complemento, en especial cuando practicar en condiciones reales es costoso o peligroso. El precio del equipo, su mantenimiento y la preparación del profesorado siguen siendo obstáculos importantes.
 
+La Figura 3 muestra el diagrama de bosque del metaanálisis citado, con el tamaño del efecto de los estudios que lo componen.
+
+![Diagrama de bosque del metaanálisis de Yang et al.](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40594-024-00487-2/MediaObjects/40594_2024_487_Fig3_HTML.png)
+
+<p align="center"><em>Figura 3.</em> Diagrama de bosque de los estudios analizados. Tomado de Yang et al. (2024), bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+
 ## Ciberseguridad
 
-La dependencia de plataformas en línea aumenta la exposición de las instituciones educativas. Microsoft (2025) sitúa a la investigación y el ámbito académico, junto con el gobierno y las tecnologías de la información, entre los sectores más afectados por las ciberamenazas, y señala que muchas de estas organizaciones operan con sistemas antiguos y equipos informáticos reducidos. En el ámbito europeo, ENISA (2025) examinó 4,875 incidentes ocurridos entre julio de 2024 y junio de 2025 e identificó el *ransomware* como la amenaza de mayor impacto.
+La dependencia de plataformas en línea aumenta la exposición de las instituciones educativas. Microsoft (2025) sitúa a la investigación y el ámbito académico, junto con el gobierno y las tecnologías de la información, entre los sectores más afectados por las ciberamenazas, y señala que muchas de estas organizaciones operan con sistemas antiguos y equipos informáticos reducidos. En el ámbito europeo, ENISA (2025) examinó 4,875 incidentes ocurridos entre julio de 2024 y junio de 2025 e identificó el *ransomware* como la amenaza de mayor impacto (Figura 4).
+
+![Portada del informe ENISA Threat Landscape 2025](https://www.enisa.europa.eu/sites/default/files/styles/large/public/2025-10/ENISA_ETL_RRSS_01.png)
+
+<p align="center"><em>Figura 4.</em> Portada del informe <em>ENISA Threat Landscape 2025</em>. Tomada de la European Union Agency for Cybersecurity (2025).</p>
 
 Frente a este panorama, una comunidad educativa puede adoptar medidas básicas: activar la autenticación multifactor, emplear contraseñas distintas para cada servicio, mantener los equipos actualizados y conservar copias de seguridad fuera de línea. A ello debe sumarse la capacitación de estudiantes, docentes y personal administrativo para reconocer intentos de *phishing*, así como la recolección de los datos estrictamente necesarios.
 
