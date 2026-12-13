@@ -1,10 +1,12 @@
-# Nuevas tendencias TIC en la educación y la sociedad digital
-
-<p align="center">Universidad Tecnológica OTEIMA<br>Trabajo de investigación</p>
-
-<p align="center"><strong>Integrantes</strong><br>Edwin Sire<br>Anthony Pinto<br>Jason Gutierrez</p>
-
-<p align="center">Diciembre de 2026</p>
+<div class="portada" align="center">
+<p class="universidad">Universidad Tecnológica OTEIMA · Trabajo de investigación</p>
+<p class="etiqueta">Tema</p>
+<h1>Nuevas tendencias TIC en la educación y la sociedad digital</h1>
+<p class="ejes">Inteligencia artificial · Aprendizaje adaptativo · Realidad extendida · Ciberseguridad</p>
+<p class="etiqueta">Integrantes</p>
+<p class="nombres">Edwin Sire · Anthony Pinto · Jason Gutierrez</p>
+<p class="fecha">Diciembre de 2026</p>
+</div>
 
 ## Resumen
 
