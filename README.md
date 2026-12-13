@@ -119,6 +119,6 @@ Microsoft. (2025). *Microsoft Digital Defense Report 2025*. https://www.microsof
 
 Organisation for Economic Co-operation and Development. (2026). *OECD Digital Education Outlook 2026*. OECD Publishing. https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html
 
-Wang, X., Huang, R. T., Sommer, M., Pei, B., Shidfar, P., et al. (2024). The efficacy of artificial intelligence-enabled adaptive learning systems from 2010 to 2022 on learner outcomes: A meta-analysis. *Journal of Educational Computing Research*. https://doi.org/10.1177/07356331241240459
+Wang, X., Huang, R. T., Sommer, M., Pei, B., Shidfar, P., Rehman, M. S., Ritzhaupt, A. D., & Martin, F. (2024). The efficacy of artificial intelligence-enabled adaptive learning systems from 2010 to 2022 on learner outcomes: A meta-analysis. *Journal of Educational Computing Research, 62*(6), 1348–1383. https://doi.org/10.1177/07356331241240459
 
 Yang, C., Zhang, J., Hu, Y., Yang, X., Chen, M., Shan, M., & Li, L. (2024). The impact of virtual reality on practical skills for students in science and engineering education: A meta-analysis. *International Journal of STEM Education, 11*, 28. https://doi.org/10.1186/s40594-024-00487-2
