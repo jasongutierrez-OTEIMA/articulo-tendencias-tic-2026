@@ -16,6 +16,8 @@ El presente trabajo examina cuatro tendencias tecnológicas con presencia crecie
 
 ## Introducción
 
+> **Idea principal:** La tecnología ya es parte diaria del estudio; queremos saber qué efectos tiene y qué hace falta para aprovecharla.
+
 Las tecnologías de la información y la comunicación (TIC) ya no ocupan un lugar ocasional en el aula. Intervienen en la forma en que los estudiantes buscan información, redactan, practican y son evaluados. De los cambios recientes, el más visible es la inteligencia artificial (IA) generativa, que en pocos años pasó a ser una herramienta de uso cotidiano.
 
 Este trabajo busca responder qué efectos tienen las tendencias tecnológicas emergentes en la educación y en la sociedad digital, y qué condiciones se requieren para aprovecharlas.
@@ -27,6 +29,8 @@ Se realizó una investigación documental de tipo descriptivo. Las fuentes consu
 El estudio tiene una limitación que conviene señalar: buena parte de los datos proviene de Europa y de países de ingresos altos, de modo que no pueden trasladarse sin reservas al contexto latinoamericano.
 
 ## Inteligencia artificial en la educación
+
+> **Idea principal:** Casi todos los estudiantes usan IA, pero entregar mejores tareas no significa haber aprendido más.
 
 Una encuesta del HEPI (2026) a 1,054 estudiantes universitarios del Reino Unido encontró que el 95 % usa IA de alguna forma y que el 94 % emplea IA generativa en trabajos evaluados. En contraste, solo el 38 % indicó que su institución le proporciona herramientas de este tipo. El uso estudiantil ha avanzado con mayor rapidez que la respuesta institucional (Figura 1).
 
@@ -40,6 +44,8 @@ En cuanto a orientación, la UNESCO publicó en 2023 una guía sobre IA generati
 
 ## Aprendizaje personalizado adaptativo
 
+> **Idea principal:** El sistema ajusta la dificultad según lo que responde cada estudiante.
+
 Un sistema adaptativo modifica el contenido, la dificultad o el ritmo según las respuestas de cada estudiante. Su funcionamiento puede representarse como un ciclo (Figura 2).
 
 ![Ciclo del aprendizaje adaptativo](ciclo-adaptativo.svg)
@@ -51,6 +57,8 @@ Wang et al. (2024) analizaron 45 estudios publicados entre 2010 y 2022 y hallaro
 Su aplicación plantea además algunos riesgos. Estos sistemas recogen una cantidad considerable de datos personales, sus algoritmos pueden reproducir sesgos y un itinerario demasiado individual puede restar espacio al trabajo colaborativo.
 
 ## Realidad extendida
+
+> **Idea principal:** Permite practicar en entornos virtuales, sobre todo cuando hacerlo en la realidad es caro o peligroso.
 
 El término realidad extendida agrupa la realidad virtual, que sumerge al usuario en un entorno digital; la realidad aumentada, que superpone elementos digitales al entorno físico; y la realidad mixta, en la que objetos reales y digitales interactúan.
 
@@ -64,6 +72,8 @@ La Figura 3 muestra cómo se seleccionaron los estudios incluidos en el metaaná
 
 ## Ciberseguridad
 
+> **Idea principal:** Mientras más usamos plataformas en línea, más debemos proteger cuentas y datos.
+
 La dependencia de plataformas en línea aumenta la exposición de las instituciones educativas. Microsoft (2025) sitúa a la investigación y el ámbito académico, junto con el gobierno y las tecnologías de la información, entre los sectores más afectados por las ciberamenazas, y señala que muchas de estas organizaciones operan con sistemas antiguos y equipos informáticos reducidos. En el ámbito europeo, ENISA (2025) examinó 4,875 incidentes ocurridos entre julio de 2024 y junio de 2025 e identificó el *ransomware* como la amenaza de mayor impacto (Figura 4).
 
 ![Portada del informe ENISA Threat Landscape 2025](https://www.enisa.europa.eu/sites/default/files/styles/large/public/2025-10/ENISA_ETL_RRSS_01.png)
@@ -73,6 +83,8 @@ La dependencia de plataformas en línea aumenta la exposición de las institucio
 Frente a este panorama, una comunidad educativa puede adoptar medidas básicas: activar la autenticación multifactor, emplear contraseñas distintas para cada servicio, mantener los equipos actualizados y conservar copias de seguridad fuera de línea. A ello debe sumarse la capacitación de estudiantes, docentes y personal administrativo para reconocer intentos de *phishing*, así como la recolección de los datos estrictamente necesarios.
 
 ## Impacto en la sociedad digital
+
+> **Idea principal:** Cada tendencia trae una oportunidad y también un riesgo.
 
 La Tabla 1 resume las oportunidades y los riesgos de cada tendencia.
 
@@ -96,6 +108,8 @@ Como complemento, se recomienda el siguiente video de UNESCO IESALC sobre la int
 <p align="center"><a href="https://www.youtube.com/watch?v=IWk7xfJ7goI">Inteligencia artificial en la educación superior: una agenda urgente para la transformación</a></p>
 
 ## Conclusiones
+
+> **Idea principal:** La tecnología ayuda si tiene un objetivo de aprendizaje; no reemplaza al docente ni el razonamiento propio.
 
 La IA forma parte de la vida académica, y la discusión pendiente es cómo utilizarla sin que el estudiante deje de razonar por cuenta propia. Esto obliga a revisar las actividades y las formas de evaluación.
 
