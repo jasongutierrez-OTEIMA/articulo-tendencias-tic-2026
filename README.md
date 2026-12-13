@@ -52,11 +52,11 @@ El término realidad extendida agrupa la realidad virtual, que sumerge al usuari
 
 Un metaanálisis de 37 estudios en ciencias e ingeniería encontró un efecto positivo moderado de la realidad virtual sobre las habilidades prácticas (g = 0.477). La mayor mejora se observó en estudiantes de medicina, y los resultados fueron superiores cuando la práctica virtual se combinó con métodos tradicionales (Yang et al., 2024). Estos datos respaldan su uso como complemento, en especial cuando practicar en condiciones reales es costoso o peligroso. El precio del equipo, su mantenimiento y la preparación del profesorado siguen siendo obstáculos importantes.
 
-La Figura 3 muestra el diagrama de bosque del metaanálisis citado, con el tamaño del efecto de los estudios que lo componen.
+La Figura 3 muestra cómo se seleccionaron los estudios incluidos en el metaanálisis citado.
 
-![Diagrama de bosque del metaanálisis de Yang et al.](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40594-024-00487-2/MediaObjects/40594_2024_487_Fig3_HTML.png)
+![Proceso de selección de estudios en Yang et al.](https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40594-024-00487-2/MediaObjects/40594_2024_487_Fig1_HTML.png)
 
-<p align="center"><em>Figura 3.</em> Diagrama de bosque de los estudios analizados. Tomado de Yang et al. (2024), bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p align="center"><em>Figura 3.</em> Diagrama de flujo de la selección de la literatura. Tomado de Yang et al. (2024), bajo licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 
 ## Ciberseguridad
 
